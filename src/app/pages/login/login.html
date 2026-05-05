@@ -1,3 +1,9 @@
+@if (erro) {
+  <p class="alerta-erro">{{ erro }}</p>
+}
+
 <input type="email" [(ngModel)]="usuario" />
 <input type="password" [(ngModel)]="senha" />
 <button (click)="entrar()">Entrar</button>
+
+<a href="novo">Novo usuário</a>
